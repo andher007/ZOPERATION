@@ -29,6 +29,8 @@ CLASS ZCL_OPERATION IMPLEMENTATION.
   method RESTA.
 
     e_resr = i_n3 - i_n4 - i_n3.
+    e_resr = i_n3 - i_n4. "ANDERSONHG branch AND1
+    e_resr = i_n4 - i_n3. "MAURICIOHG branch MAU1
 
   endmethod.
 
